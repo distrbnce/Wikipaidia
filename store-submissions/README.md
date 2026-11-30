@@ -79,8 +79,8 @@ The privacy label was published on November 2. Content rights are saved as
 and the default, without an override. Three labeled WebKit fixture screenshots
 are uploaded. Review contact information is saved privately, and the Paid Apps
 Agreement is **Active**. Version **0.11.0, build 3** was submitted to App Review on
-**November 2, 2026 at 3:01 PM America/Chicago** and is **Waiting for Review**.
-Automatic release after approval is selected. Store approval remains pending.
+**November 2, 2026 at 3:01 PM America/Chicago**. Apple approved the release,
+and it is available on the [Mac App Store](https://apps.apple.com/us/app/wikipaidia/id6829067688?mt=12).
 
 Use the current publisher forms' definitions when completing privacy disclosures.
 The listing files include the actual network and local-storage behavior to support

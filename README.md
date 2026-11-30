@@ -15,12 +15,14 @@ Pablo Torre Finds Out, Wikipedia, or the Wikimedia Foundation.
 
 ## Try it
 
+Install Wikipaidia for Safari from the [Mac App Store](https://apps.apple.com/us/app/wikipaidia/id6829067688?mt=12).
+
 Download the ZIP for your browser from the
 [latest GitHub release](https://github.com/distrbnce/Wikipaidia/releases/latest),
 then follow the installation steps below. You can also use this repository's
 `extension/` folder directly.
 
-The setup below uses local developer loading. Safari, Chrome, and Edge share the
+The manual setup below uses local developer loading. Safari, Chrome, and Edge share the
 same [`extension`](extension/) source; store submission is a separate distribution
 step.
 
@@ -39,7 +41,7 @@ step.
 After source changes, reload Wikipaidia on the extensions page and reload the
 article. [CHROMIUM.md](CHROMIUM.md) has browser-specific steps and official guides.
 
-### Safari
+### Safari temporary installation
 
 1. Open Safari **Settings → Advanced → Show features for web developers**.
 2. Open **Settings → Developer → Add Temporary Extension…** and select the

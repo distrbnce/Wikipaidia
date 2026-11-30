@@ -13,7 +13,7 @@ SHA-256: `65368279101ee53579d634a96e9890653f7c7c2cfe7e585a576b4a3af73d46e5`.
 The current store candidate is the signed native **0.11.0 (3)** archive, uploaded
 successfully on November 2. Apple processed and validated it, and the build was
 selected and saved for the App Store version. It was submitted to App Review on
-**November 2, 2026 at 3:01 PM America/Chicago** and is **Waiting for Review**.
+**November 2, 2026 at 3:01 PM America/Chicago** and is available on the [Mac App Store](https://apps.apple.com/us/app/wikipaidia/id6829067688?mt=12).
 
 ## Current App Store Connect status
 
@@ -38,9 +38,7 @@ selected and saved for the App Store version. It was submitted to App Review on
   Content rights are saved as **Yes**. Approved age-rating answers are saved,
   producing **13+** with the default setting and no override.
 - The Paid Apps Agreement is **Active**.
-- **Submitted November 2, 2026 at 3:01 PM America/Chicago; Waiting for Review.**
-  Automatic release after approval is selected. Apple has not yet approved or
-  published this store version.
+- **Approved and available on the [Mac App Store](https://apps.apple.com/us/app/wikipaidia/id6829067688?mt=12).**
 
 ## App Store fields
 
@@ -49,7 +47,7 @@ selected and saved for the App Store version. It was submitted to App Review on
 | Name | Wikipaidia |
 | Subtitle | Wikipedia disclosure reader |
 | Platform | macOS only |
-| Version | 0.11.0, build 3; submitted and Waiting for Review |
+| Version | 0.11.0, build 3; approved and released |
 | Primary language | English (United States) |
 | Primary category | Utilities; keep the packaged app category consistent |
 | Publisher/seller display name | Michael Howard; verified in the user's signed-in Apple account |
@@ -140,8 +138,7 @@ area. Do not rely on the packager being inside the app record's Xcode Cloud tab.
    three labeled WebKit fixture screenshots are uploaded.
 4. Select and save the processed build, click **Add for Review**, then confirm
    **Submit for Review** in the draft submission. Version **0.11.0 (3)** completed
-   these steps on November 2 and is **Waiting for Review**, with automatic release
-   after approval selected. Monitor App Review for requests or a decision.
+   these steps on November 2 and is available on the [Mac App Store](https://apps.apple.com/us/app/wikipaidia/id6829067688?mt=12).
 
 Alternatively, upload the verified source ZIP through the web packager and inspect
 its result. It packages the extension into a containing app; the repository's

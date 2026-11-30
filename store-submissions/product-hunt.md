@@ -1,8 +1,7 @@
 # Product Hunt launch — Wikipaidia
 
 Prepared November 2, 2026. Use Michael Howard's personal Product Hunt account.
-Keep the launch in draft while Safari App Review is pending. This file is launch
-preparation, not evidence that a Product Hunt draft has been saved or published.
+This file contains the launch materials. Safari is available on the [Mac App Store](https://apps.apple.com/us/app/wikipaidia/id6829067688?mt=12).
 The browser currently requires the owner to sign in before a draft can be saved.
 
 ## Listing copy and media
@@ -55,8 +54,7 @@ inspiration episode belongs in the maker comment; it is not a product demo.
   them as the launch's installation links.
 - Chrome and Edge currently require the README's developer-loading instructions.
   Do not imply Chrome Web Store or Microsoft Edge Add-ons availability.
-- Safari **0.11.0 (3)** was submitted November 2 and is **Waiting for Review**.
-  Add the public App Store link only once Apple approves and the listing is live.
+- Add the public [Mac App Store](https://apps.apple.com/us/app/wikipaidia/id6829067688?mt=12) link for Safari.
 - Update the maker comment's availability paragraph when distribution changes.
 - Open the final links and complete a clean installation before scheduling.
 

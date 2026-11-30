@@ -1,5 +1,7 @@
 # Safari development
 
+Install the public Safari release from the [Mac App Store](https://apps.apple.com/us/app/wikipaidia/id6829067688?mt=12).
+
 Wikipaidia requires **Safari 16.4 or later** on macOS. Its web-extension source is
 in `extension/`.
 The build helper generates a macOS container for that same extension in
@@ -102,8 +104,7 @@ The **0.11.0 (3)** release candidate was archived with **Xcode 27.2 RC (27B48)**
 with the settings and resource/signature checks above, and uploaded successfully
 on November 2, 2026. Apple processed and validated the build. It was selected and
 saved for the App Store version and submitted at **3:01 PM America/Chicago** that
-day; its status is **Waiting for Review**, with automatic release after approval
-selected. Archive checks do not establish runtime testing on every supported Mac
+day. Apple approved the release, which is available on the [Mac App Store](https://apps.apple.com/us/app/wikipaidia/id6829067688?mt=12). Archive checks do not establish runtime testing on every supported Mac
 or OS. Current listing status is in the
 [Safari submission notes](store-submissions/safari-listing.md).
 
